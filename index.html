@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeFinder - Cook Smart, Waste Less</title>
+    <meta name="description" content="Turn your available ingredients into delicious recipes. Find perfect recipes using ingredients you already have and reduce food waste.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" id="logo">
+                    <span class="chef-icon">👨‍🍳</span>
+                    <h1>RecipeFinder</h1>
+                </div>
+                <button id="newSearchBtn" class="btn btn-outline hidden">New Search</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Input View -->
+        <div id="inputView" class="view">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-image">
+                    <img src="pexels-ella-olsson-572949-1640777.jpg" alt="Fresh ingredients for cooking">
+                    <div class="hero-overlay">
+                        <h2>Cook Smart, Waste Less</h2>
+                        <p>Turn your available ingredients into delicious recipes</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features -->
+            <section class="features">
+                <div class="feature">
+                    <div class="feature-icon">🍴</div>
+                    <h3>Smart Matching</h3>
+                    <p>Find recipes that use the ingredients you already have</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Reduce Waste</h3>
+                    <p>Use up ingredients before they expire and minimize food waste</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>Save Time</h3>
+                    <p>Get instant recipe suggestions without endless searching</p>
+                </div>
+            </section>
+
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="input-header">
+                    <h3>What's in your kitchen?</h3>
+                    <p>Add the ingredients you have and we'll find perfect recipes for you</p>
+                </div>
+                
+                <div class="ingredient-input">
+                    <form id="ingredientForm" class="input-form">
+                        <input 
+                            type="text" 
+                            id="ingredientField"
+                            placeholder="Enter an ingredient (e.g., chicken, tomatoes, pasta)"
+                            class="input-field"
+                        >
+                        <button type="submit" class="btn btn-secondary">Add</button>
+                    </form>
+
+                    <div id="ingredientTags" class="ingredient-tags hidden"></div>
+                    
+                    <button id="findRecipesBtn" class="btn btn-primary btn-large hidden">
+                        Find Recipes
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Search Results View -->
+        <div id="searchView" class="view hidden">
+            <div class="search-header">
+                <div class="search-info">
+                    <h2>Recipe Suggestions</h2>
+                    <p id="searchDescription">Based on your ingredients</p>
+                </div>
+                <div class="search-actions">
+                    <button id="refreshBtn" class="btn btn-outline">Refresh</button>
+                    <button id="newSearchBtn2" class="btn btn-outline">New Search</button>
+                </div>
+            </div>
+            
+            <div class="ingredients-display">
+                <div id="selectedIngredients" class="selected-ingredients"></div>
+            </div>
+
+            <div id="loadingSearch" class="loading hidden">
+                <div class="loading-text">Searching for recipes...</div>
+            </div>
+
+            <div id="recipeGrid" class="recipe-grid"></div>
+        </div>
+
+        <!-- Recipe Detail View -->
+        <div id="detailView" class="view hidden">
+            <div class="detail-header">
+                <button id="backBtn" class="btn btn-outline">← Back to Results</button>
+            </div>
+            
+            <div id="loadingDetail" class="loading hidden">
+                <div class="loading-text">Loading recipe details...</div>
+            </div>
+
+            <div id="recipeDetail" class="recipe-detail"></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 RecipeFinder. Discover amazing recipes .</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
